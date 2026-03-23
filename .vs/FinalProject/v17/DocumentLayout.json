@@ -1,0 +1,461 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\Desktop\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\addtocart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\addtocart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\models\\productproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\productproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\models\\productcatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\productcatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\models\\log_in.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\log_in.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\models\\checkoutmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\checkoutmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\migrations\\20250826003519_seedproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\migrations\\20250826003519_seedproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\migrations\\20250826002119_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\migrations\\20250826002119_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\finalproject.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\finalproject.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\removefromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\removefromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\main.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\main.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\checkoutcomplete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\checkoutcomplete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\finalproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\finalproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|c:\\users\\pc\\desktop\\finalproject\\finalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E385D5C-B6FE-489F-A128-3433E1B93132}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "FinalProject\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T12:58:39.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250826003519_SeedProducts.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Migrations\\20250826003519_SeedProducts.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Migrations\\20250826003519_SeedProducts.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Migrations\\20250826003519_SeedProducts.cs",
+              "RelativeToolTip": "FinalProject\\Migrations\\20250826003519_SeedProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:35:19.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAqwBsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:37:16.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductCatalog.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\ProductCatalog.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\ProductCatalog.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\ProductCatalog.cs",
+              "RelativeToolTip": "FinalProject\\Models\\ProductCatalog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:55:56.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Checkout.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\Checkout.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvy0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T19:20:57.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Cart.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Cart.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\Cart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T18:11:20.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CheckoutModel.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\CheckoutModel.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\CheckoutModel.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\CheckoutModel.cs",
+              "RelativeToolTip": "FinalProject\\Models\\CheckoutModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T22:02:29.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\CartItem.cs",
+              "RelativeToolTip": "FinalProject\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:20:53.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Log_in.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\Log_in.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\Log_in.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\Log_in.cs",
+              "RelativeToolTip": "FinalProject\\Models\\Log_in.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:47:23.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FinalProject",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\FinalProject.csproj",
+              "RelativeDocumentMoniker": "FinalProject\\FinalProject.csproj",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\FinalProject.csproj",
+              "RelativeToolTip": "FinalProject\\FinalProject.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T20:26:31.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "FinalProject\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:37:17.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductProperties.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\ProductProperties.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\ProductProperties.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\ProductProperties.cs",
+              "RelativeToolTip": "FinalProject\\Models\\ProductProperties.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:59:01.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Models\\User.cs",
+              "RelativeToolTip": "FinalProject\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:46:15.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddToCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\AddToCart.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\AddToCart.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\AddToCart.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\AddToCart.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvyoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:39:13.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CheckoutComplete.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\CheckoutComplete.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\CheckoutComplete.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\CheckoutComplete.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\CheckoutComplete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T19:33:23.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\Login.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAADwv3MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:50:31.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "FinalProject\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T20:54:38.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\SignUp.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\SignUp.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\SignUp.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAADwv3YAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:51:59.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250826002119_Initial Migration.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Migrations\\20250826002119_Initial Migration.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Migrations\\20250826002119_Initial Migration.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Migrations\\20250826002119_Initial Migration.cs",
+              "RelativeToolTip": "FinalProject\\Migrations\\20250826002119_Initial Migration.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:21:19.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RemoveFromCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\RemoveFromCart.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\RemoveFromCart.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\RemoveFromCart.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\RemoveFromCart.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T20:10:07.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Main.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Main.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Home\\Main.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Home\\Main.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Home\\Main.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:53:43.045Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\appsettings.json",
+              "RelativeDocumentMoniker": "FinalProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\appsettings.json",
+              "RelativeToolTip": "FinalProject\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T21:04:35.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeToolTip": "FinalProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:53:16.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FinalProject.csproj",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\FinalProject.csproj",
+              "RelativeDocumentMoniker": "FinalProject\\FinalProject.csproj",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\FinalProject.csproj",
+              "RelativeToolTip": "FinalProject\\FinalProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T20:40:34.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:41:18.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\FinalProject\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAIBJwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:41:19.74Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+﻿@model CheckoutModel
+@{
+    Layout = "_Layout";
+}
+
+<h2>Checkout</h2>
+
+<div class="checkout-container">
+
+    <h4>Order Summary</h4>
+    <p><strong>Total:</strong> @Model.Subtotal.ToString("0.00") JD</p>
+
+    @using (Html.BeginForm("Checkout", "Home", FormMethod.Post))
+    {
+        <div class="form-group">
+            @Html.LabelFor(m => m.Name)
+            @Html.TextBoxFor(m => m.Name, new { @class = "form-control", placeholder = "Enter your full name", required = "required" })
+            @Html.ValidationMessageFor(m => m.Name, "", new { @class = "text-danger" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Address)
+            @Html.TextAreaFor(m => m.Address, new { @class = "form-control", rows = 3, placeholder = "Enter delivery address", required = "required" })
+            @Html.ValidationMessageFor(m => m.Address, "", new { @class = "text-danger" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Email)
+            @Html.TextBoxFor(m => m.Email, new { @class = "form-control", type = "email", placeholder = "Enter email", required = "required" })
+            @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Phone)
+            @Html.TextBoxFor(m => m.Phone, new { @class = "form-control", type = "tel", placeholder = "Enter phone number", required = "required" })
+            @Html.ValidationMessageFor(m => m.Phone, "", new { @class = "text-danger" })
+        </div>
+
+        
+        @Html.HiddenFor(m => m.Subtotal)
+
+        <button type="submit" class="btn btn-success">Place Order</button>
+    }
+</div>
+

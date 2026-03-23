@@ -1,0 +1,42 @@
+﻿@{
+    Layout = "_Layout";
+    decimal total = ViewBag.Total ?? 0m;
+}
+@model List<ProductProperties>
+
+    @foreach(var p in Model){
+    <div class="product_card">
+        <img src="~/images/@p.ImageFile" height="150px" width="150px" alt="@p.Name" />
+        <div class="info">
+            @if (p.Category != "Sticker")
+            {
+                <h3>@p.Name</h3>
+            }
+            else
+            {
+                <h3>Sticker</h3>
+            }
+
+    </div>
+        <div class="price">@(p.Price.ToString("0.##")) JD</div>
+        @using (Html.BeginForm("AddToCart", "Home", FormMethod.Post))
+        {
+            @Html.Hidden("id", p.Id)
+            @if(p.HasSizes)
+            {
+                <label>Size</label>
+                @Html.DropDownList("size", new List<SelectListItem> {
+                new SelectListItem { Text = "Choose…", Value = "" },
+                new SelectListItem { Text = "Small", Value = "S" },
+               new SelectListItem { Text = "Medium", Value = "M" },
+                new SelectListItem { Text = "Large", Value = "L" }
+                      }, new { required = "required" })
+        }
+
+        <label>Qty</label>
+        @Html.TextBox("qty", "1", new { type = "number", min = "1" })
+
+        <button type="submit" class="btn-primary">Add to cart</button>
+    }
+    </div>
+    }

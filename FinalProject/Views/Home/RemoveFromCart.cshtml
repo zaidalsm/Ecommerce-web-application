@@ -1,0 +1,28 @@
+﻿@model CartItem
+@{
+    Layout = "_Layout";
+}
+
+<h2>Remove Item</h2>
+
+<p>Are you sure you want to remove this item from your cart?</p>
+
+<div class="card p-3 mb-3 shadow-sm">
+    <img src="~/images/@Model.ImageFile" alt="@Model.Name" width="100" height="100" />
+    <p><strong>@Model.Name</strong></p>
+    <p>Size: @(Model.Size ?? "—")</p>
+    <p>Price: @Model.UnitPrice.ToString("0.00") JD</p>
+    <p>Quantity: @Model.Quantity</p>
+    <p><strong>Subtotal:</strong> @Model.Subtotal.ToString("0.00") JD</p>
+</div>
+
+@using (Html.BeginForm("Remove", "Home", FormMethod.Post))
+{
+    @Html.Hidden("id", Model.ProductId)
+    @Html.Hidden("size", Model.Size)
+
+    <button type="submit" class="btn btn-danger">Yes, remove</button>
+    <a asp-action="Cart" class="btn btn-secondary">Cancel</a>
+}
+
+

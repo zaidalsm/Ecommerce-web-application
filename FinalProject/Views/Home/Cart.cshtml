@@ -1,0 +1,71 @@
+﻿@{
+    Layout = "_Layout";
+    decimal total = ViewBag.Total ?? 0m;
+}
+@model List<CartItem>
+
+
+
+
+    <h2 class="page-title">Your Cart</h2>
+
+    @if (!Model.Any())
+
+    {
+        <p>Your cart is empty.</p>
+        <a class="btn-primary" asp-controller="Products" asp-action="TShirts">Browse Products</a>
+
+    }
+
+    else
+
+    {
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Size</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Subtotal</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+
+                @foreach (var item in Model)
+
+                {
+                    <tr>
+                        <td class="item-cell">
+                            <img src="~/images/@item.ImageFile" width="100px" height="100px" alt="@item.Name" />
+                            <span>@item.Name</span>
+                        </td>
+                        <td>@(item.Size ?? "—")</td>
+                        <td>@item.UnitPrice.ToString("0.##") JD</td>
+                        <td>@item.Quantity</td>
+                        <td>@item.Subtotal.ToString("0.##") JD</td>
+                        <td>
+                        @using (Html.BeginForm("RemoveFromCart", "Home", FormMethod.Post))
+                            {
+                                @Html.Hidden("id", item.ProductId)
+                                @Html.Hidden("size", item.Size)
+
+                                <button type="submit" class="btn btn-danger">Remove</button>
+                            }
+                        </td>
+                    </tr>
+
+                }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4" class="align-right"><strong>Total</strong></td>
+                    <td colspan="2"><strong>@total.ToString("0.##") JD</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+    <a class="btn btn-primary" asp-controller="Home" asp-action="Checkout">Buy</a>
+
+    }
+    

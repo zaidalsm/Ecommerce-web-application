@@ -1,0 +1,17 @@
+﻿@model CheckoutModel
+@{
+    Layout = "_Layout";
+}
+
+<h2>Thank you for your purchase!</h2>
+<p>Your order has been placed successfully. We will contact you soon for delivery.</p>
+
+<ul>
+    <li><strong>Name:</strong> @Model.Name</li>
+    <li><strong>Email:</strong> @Model.Email</li>
+    <li><strong>Phone:</strong> @Model.Phone</li>
+    <li><strong>Delivery Address:</strong> @Model.Address</li>
+    <li><strong>Total Paid:</strong> @Model.Subtotal.ToString("0.00") JD</li>
+</ul>
+
+<a href="@Url.Action("Main", "Home")" class="btn btn-primary">Back to Home</a>
